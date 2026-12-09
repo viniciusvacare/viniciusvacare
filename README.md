@@ -85,6 +85,8 @@ Open to new projects and collaborations. Reach me on [LinkedIn](https://linkedin
 ## 📊 GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=viniciusvacare&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusvacare&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=viniciusvacare&theme=github_dark" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=viniciusvacare&theme=github_dark" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=viniciusvacare&theme=github-dark-blue&hide_border=true" />
 </div>
