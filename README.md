@@ -15,8 +15,6 @@ Desenvolvedor focado em **back-end, front-end e integração de sistemas**. Tran
 | **Front-end** | `TypeScript` `React` `Angular` `Svelte` `Tailwind` |
 | **Dados & Outros** | `Oracle` `PostgreSQL` `MySQL` `Supabase` `Vercel` `Godot` |
 
-<sub>Aberto a novos projetos e parcerias — vamos conversar no <a href="https://linkedin.com/in/vinicius-vacare">LinkedIn</a>.</sub>
-
 <details>
 <summary>English</summary>
 <br>
@@ -27,7 +25,5 @@ Software developer focused on **back-end, front-end and system integrations**. I
 - **Building:** web apps, mobile games and developer tools
 - **Exploring:** Rust, Go and Kotlin for fast, lightweight apps
 - **Workflow:** using AI to automate workflows and ship faster
-
-<sub>Open to new projects and collaborations — let's connect on <a href="https://linkedin.com/in/vinicius-vacare">LinkedIn</a>.</sub>
 
 </details>
